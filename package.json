@@ -1,0 +1,22 @@
+{
+  "name": "sdg-live-search-server",
+  "version": "1.0.0",
+  "description": "Live Search Filter + Express Static File Server — SDG 4 & SDG 9 themed project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["SDG", "live-search", "express", "static-server", "education", "innovation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
